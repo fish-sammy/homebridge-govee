@@ -60,7 +60,7 @@
     "axios": "^1.11.0",
     "node-persist": "^4.0.4",
     "node-rsa": "^1.1.1",
-    "p-queue": "^8.1.0",
+    "p-queue": "^8.1.1",
     "pem": "^1.14.8"
   },
   "optionalDependencies": {
